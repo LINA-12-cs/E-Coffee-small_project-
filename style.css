@@ -1,0 +1,117 @@
+html {
+    scroll-behavior: smooth;
+}
+section,
+#page,#contact {
+    scroll-margin-top: 100px;
+}
+body {
+    font-family: "Iosevka Charon Mono", monospace;
+    background-color: whitesmoke;
+}
+
+#cart-count {
+    background-color: red;
+    color: white;
+    display: flex;
+    width: 18px;
+    height: 18px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    position: absolute;
+    top: -4px;
+    right: -5px;
+}
+
+.hero-img {
+    height: 80vh;
+    object-fit: cover;
+    filter: blur(2px);
+}
+
+.hero-caption {
+    top: 60%;
+    /* transform: translate(-30%); */
+    bottom: unset;
+    text-align: center;
+    font-size: 3rem;
+}
+
+.hero-caption h3 {
+    font-weight: bold;
+    color: rgb(82, 67, 49);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .hero-img {
+        height: 45vh;
+    }
+
+    .hero-caption h3 {
+        font-size: 0.9rem;
+        line-height: 0.2;
+        word-wrap: break-word;
+    }
+
+    .hero-caption h5 {
+        font-size: 0.5rem;
+        line-height: 0.9;
+    }
+
+    hero-caption button {
+        font-size: 9px;
+        padding: 4px 10px;
+    }
+
+    .hero-caption .btn {
+        margin-top: -5px;
+    }
+
+}
+@media (max-width: 992px) and (min-width:769px) {
+    .hero-img {
+        height: 50vh;
+    }
+    .hero-caption h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero-caption p {
+        font-size: 1rem;
+    }
+}
+.coffee-card {
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+.coffee-card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.e-coffee {
+    background-color: rgb(103, 102, 102);
+    color: white;
+}
+
+.menu {
+    text-decoration: none;
+}
+
+ul,
+li,
+a {
+    text-decoration: none;
+    list-style: none;
+    color: white;
+}
+.e-coffee ul{
+    padding-left: 0;
+}
+
+.e-coffee li{
+    list-style: none;
+    margin-top: 8px;
+}
